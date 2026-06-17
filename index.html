@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fitbit Air — the lightest, most advanced health band ever. Track everything that matters, beautifully." />
+  <title>Fitbit Air</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='none' stroke='%2300b0b9' stroke-width='10'/></svg>" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#top" aria-label="Fitbit Air home">
+        <svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="9"/><circle cx="50" cy="50" r="9" fill="currentColor"/></svg>
+        <span>Fitbit&nbsp;Air</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#design">Design</a>
+        <a href="#health">Health</a>
+        <a href="#battery">Battery</a>
+        <a href="#specs">Specs</a>
+      </nav>
+      <a href="#buy" class="nav__buy">Buy</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" id="overview">
+      <div class="hero__copy reveal">
+        <p class="eyebrow">Introducing</p>
+        <h1 class="hero__title">Fitbit Air</h1>
+        <p class="hero__tagline">Impossibly light. Impossibly smart.</p>
+        <div class="hero__ctas">
+          <a href="#buy" class="btn btn--primary">Buy from $149</a>
+          <a href="#health" class="btn btn--ghost">Learn more ›</a>
+        </div>
+      </div>
+      <div class="hero__stage reveal">
+        <div class="device" aria-hidden="true">
+          <div class="device__band"></div>
+          <div class="device__screen">
+            <div class="device__metric"><span class="device__num" data-count="128">0</span><span class="device__unit">BPM</span></div>
+            <div class="device__ring"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner stat strip -->
+    <section class="strip">
+      <div class="strip__item reveal"><span class="strip__num" data-count="14">0</span><span class="strip__label">days battery</span></div>
+      <div class="strip__item reveal"><span class="strip__num" data-count="40">0</span><span class="strip__label">health metrics</span></div>
+      <div class="strip__item reveal"><span class="strip__num" data-count="18">0</span><span class="strip__label">grams light</span></div>
+      <div class="strip__item reveal"><span class="strip__num" data-count="50">0</span><span class="strip__label">m water resistant</span></div>
+    </section>
+
+    <!-- Design -->
+    <section class="feature feature--dark" id="design">
+      <div class="feature__inner">
+        <p class="eyebrow eyebrow--light">Design</p>
+        <h2 class="feature__title">So light, you'll forget it's there.</h2>
+        <p class="feature__body">Milled from a single piece of aerospace-grade aluminum and wrapped in a soft-touch fluoroelastomer band, Fitbit Air weighs just 18 grams. The 1.6-inch AMOLED display curves seamlessly into the frame, so all you see is your data.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__icon">◐</div>
+          <h3>Always-on AMOLED</h3>
+          <p>A vivid, edge-to-edge display that's readable in direct sunlight at 1,000 nits.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">❖</div>
+          <h3>Aerospace aluminum</h3>
+          <p>Stronger than steel, lighter than air. Four anodized finishes to choose from.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">≈</div>
+          <h3>Swimproof to 50m</h3>
+          <p>Pool, ocean, shower — track every lap without a second thought.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Health -->
+    <section class="feature" id="health">
+      <div class="feature__inner">
+        <p class="eyebrow">Health</p>
+        <h2 class="feature__title">A lab on your wrist.</h2>
+        <p class="feature__body">Continuous heart rate, blood oxygen, skin temperature, stress, and sleep stages — measured around the clock by our most advanced sensor array yet.</p>
+      </div>
+      <div class="health-grid">
+        <div class="health-grid__item reveal">
+          <span class="health-grid__metric" data-count="99">0</span><span class="health-grid__unit">%</span>
+          <p>SpO₂ accuracy</p>
+        </div>
+        <div class="health-grid__item reveal">
+          <span class="health-grid__metric">24/7</span>
+          <p>Heart rate tracking</p>
+        </div>
+        <div class="health-grid__item reveal">
+          <span class="health-grid__metric" data-count="6">0</span><span class="health-grid__unit"> stages</span>
+          <p>Sleep analysis</p>
+        </div>
+        <div class="health-grid__item reveal">
+          <span class="health-grid__metric">ECG</span>
+          <p>On-demand readings</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Battery -->
+    <section class="feature feature--tint" id="battery">
+      <div class="feature__inner">
+        <p class="eyebrow">Battery</p>
+        <h2 class="feature__title">Two weeks. One charge.</h2>
+        <p class="feature__body">A redesigned low-power chip and 200mAh cell deliver up to 14 days of life. A six-minute top-up gives you a full day. Charge it less, live with it more.</p>
+        <div class="battery">
+          <div class="battery__bar"><span class="battery__fill"></span></div>
+          <p class="battery__caption">6 min charge = 1 full day</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buy -->
+    <section class="buy" id="buy">
+      <h2 class="buy__title">Fitbit Air</h2>
+      <p class="buy__price">From <strong>$149</strong> or $12.42/mo. for 12 mo.*</p>
+      <div class="buy__colors" role="group" aria-label="Choose a finish">
+        <button class="swatch swatch--midnight is-active" data-name="Midnight" aria-label="Midnight"></button>
+        <button class="swatch swatch--silver" data-name="Silver" aria-label="Silver"></button>
+        <button class="swatch swatch--gold" data-name="Gold" aria-label="Gold"></button>
+        <button class="swatch swatch--teal" data-name="Teal" aria-label="Teal"></button>
+      </div>
+      <p class="buy__chosen">Finish: <span id="chosenColor">Midnight</span></p>
+      <a href="#top" class="btn btn--primary btn--lg">Add to Bag</a>
+
+      <!-- Specs table -->
+      <div class="specs" id="specs">
+        <h3>Tech Specs</h3>
+        <dl>
+          <div><dt>Display</dt><dd>1.6″ AMOLED, 1,000 nits, always-on</dd></div>
+          <div><dt>Weight</dt><dd>18 g (band excluded)</dd></div>
+          <div><dt>Battery</dt><dd>Up to 14 days, 6-min fast charge</dd></div>
+          <div><dt>Sensors</dt><dd>Heart rate, SpO₂, ECG, skin temp, altimeter</dd></div>
+          <div><dt>Water resistance</dt><dd>50 m (5 ATM)</dd></div>
+          <div><dt>Connectivity</dt><dd>Bluetooth 5.3, NFC, GPS</dd></div>
+          <div><dt>Compatibility</dt><dd>iOS 16+ and Android 11+</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Fitbit Air is a fictional product created as a design demo. Not affiliated with Fitbit, Google, or Apple.</p>
+    <p class="footer__legal">*Monthly pricing is illustrative. © <span id="year"></span> Appledupe. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
